@@ -1,0 +1,40 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio
+.vs/
+.vscode/
+
+# NuGet
+*.nupkg
+packages/
+*.snupkg
+
+# Logs
+*.log
+
+# Mac OS
+.DS_Store
+
+# Rider
+.idea/
+
+# Docker
+docker-compose.override.yml
+
+# EF Core Migrations
+Migrations/
+
+# Configuración sensible
+appsettings.Local.json
+*.local.settings.json
+
+# Otros archivos temporales
+*.tmp
+*.temp
+*.cache
